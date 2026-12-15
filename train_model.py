@@ -36,6 +36,7 @@ for name, model in models.items():
     print(f"  {name}: {acc:.4f}")
     if acc > best_acc:
         best_name, best_model, best_acc = name, model, acc
+
 # 4. Save the trained model FIRST (so it is never lost)
 joblib.dump(best_model, "models/gesture_model.pkl")
 print(f"\nBest model: {best_name} ({best_acc:.4f})")
